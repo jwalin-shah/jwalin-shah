@@ -1,54 +1,44 @@
-<div align="center">
+# Jwalin Shah
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg" />
-  <img src="hero-light.svg" alt="Jwalin Shah — Reliable agent systems, measured end to end." width="900" />
-</picture>
+I build reliable AI systems with explicit boundaries: local-first tools, grounded retrieval, safe execution, and independent verification.
 
-</div>
+[Portfolio](https://jwalin-shah.github.io) · [LinkedIn](https://linkedin.com/in/jwalin-shah) · [Email](mailto:jwalinshah13@gmail.com)
 
-I build systems that make probabilistic agents inspectable and dependable: isolated execution, deterministic verification, grounded retrieval, evaluation infrastructure, and fully local inference.
+## The system I am building
 
-[**Portfolio**](https://jwalin-shah.github.io) · [**Resume**](https://github.com/jwalin-shah/jwalin-shah/raw/main/Jwalin_Shah_Resume_General.pdf) · [**LinkedIn**](https://linkedin.com/in/jwalin-shah) · [**Email**](mailto:jwalinshah13@gmail.com)
+**LifeOps** is the intended user-facing coordination layer for personal work: one place to describe a task, decide what may happen, route it to a suitable worker, verify the result, and keep a durable record. Its design composes replaceable agents and tools while keeping owner authority explicit.
 
----
+The intended boundaries are:
 
-### Systems and evidence
+| Component | Responsibility |
+| --- | --- |
+| LifeOps *(private, in progress)* | Request, approval, routing, status, and evidence references across workflows |
+| [HomeBase](https://github.com/jwalin-shah/homebase) | Owner decisions, grants, and durable signed receipts |
+| agent-os *(private)* | Compile intent into typed workflows and checkable constraints |
+| Bridge ([public architecture](https://github.com/jwalin-shah/bridge-architecture)) | Isolated worker execution and independent verification |
+| Axioms ([invariant catalogue](https://github.com/jwalin-shah/axioms)) | Reusable engineering invariants and verification guidance |
+| Rex *(operator tooling)* | Reconnectable terminal sessions for people and coding agents; it does not provide authorization |
 
-**1. [OpenHuman](https://github.com/tinyhumansai/openhuman)** — *Active · upstream*  
-Personal memory and ingest in the Rust core: hybrid FTS5 + sqlite-vec retrieval, staged iMessage/Gmail/Calendar/Contacts ingest, contact identity via CNContactStore, and production hardening around citations, RPC, privacy/security, and chat reliability. [[69 merged upstream PRs](https://github.com/tinyhumansai/openhuman/pulls?q=is%3Apr+author%3Ajwalin-shah+is%3Amerged)]
+This is a **target composition**, not a claim that all components are integrated or running as one service. The LifeOps work has a hermetic local execution proof; production access, HomeBase/Bridge acceptance, and OCI execution remain unproven.
 
-**2. [voice-engine-swift](https://github.com/jwalin-shah/voice-engine-swift)** — *Active · local product*  
-Fully local dictation (Moonshine + CoreML). Bench: 26 ASR configs · 560 clips · moonshine-tiny **0.2177 WER / 0.05 RTF** vs canary-qwen-2.5B **0.2162 / 0.73** — same accuracy class, **14× lower RTF**. Tests: **62/62** v0.1 acceptance · **348/349** full regression (one CoreML OS regression documented).
+## Selected projects
 
-**3. [officeqa-arena](https://github.com/jwalin-shah/officeqa-arena)** — *Completed case study*  
-Sentient Cohort 0 grounded QA: **184.5/246 (75%)** at \$1.71 · ~4,400 evaluations. Evidence selection caused 48% of failures; correctly grounded Python had 0% arithmetic errors. [research.pdf](https://github.com/jwalin-shah/officeqa-arena/blob/main/research.pdf).
+- [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) — public, runnable assurance slice for leased execution and independent verification.
+- [HomeBase](https://github.com/jwalin-shah/homebase) — local-first admission authority and durable signed-receipt source.
+- [Axioms](https://github.com/jwalin-shah/axioms) — engineering invariants drawn from production systems and formal sources.
+- [Personal Assistant](https://github.com/jwalin-shah/personal-assistant) — local-first assistant runtime with deterministic tool routing and provider choice.
+- [Inbox](https://github.com/jwalin-shah/inbox) — local communication and productivity interface over selected personal-data sources.
+- [Data Connect Framework](https://github.com/jwalin-shah/data-connect-framework) — privacy-conscious schemas and pipelines for normalizing personal data.
+- [Trajectory](https://github.com/jwalin-shah/trajectory) — normalize agent transcripts into validated records for analysis and evaluation.
+- [Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift) — fully local macOS dictation using Swift and CoreML.
+- [OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) — grounded financial-document QA evaluation case study.
+- [WorldLoop](https://github.com/jwalin-shah/worldloop) — research prototype for compiling workflow context and execution policies.
+- [M5 Tools](https://github.com/jwalin-shah/m5tools) — Apple Silicon monitoring and thermal utilities.
 
-**4. Bridge** — *Private architecture* · [sanitized overview + runnable lease slice →](https://github.com/jwalin-shah/bridge-architecture)  
-Spawn → verify → deliver for coding agents: deny-default sandboxing, leased worktrees, fresh-checkout verification. Public repo ships one inspectable assurance slice (TLA+ + Go property test + CI); full catalog stays private.
+## How the pieces fit
 
----
+The direction is: **personal sources and project repositories → explicit request and owner decision → typed workflow → bounded worker → separate verification → durable receipt and readable status**. Rex can keep a human or agent connected to a terminal during this work. It is an optional session surface; the workflow policy and durable evidence belong in LifeOps and its authority/verification contracts.
 
-<div align="center">
+## Current state
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg" />
-  <img src="stats-light.svg" alt="Capability strip: Rust+Go production core, Swift+CoreML local ASR, TLA+/Z3/Lean formal assurance, robotics ops across 5 platforms." width="900" />
-</picture>
-
-</div>
-
----
-
-### Background
-
-| | |
-|---|---|
-| **OpenHuman** (tinyhumansai) | Core contributor — personal memory, ingest, hybrid retrieval |
-| **Break the Web / LiveLM** | AI Systems Engineer — grounded retrieval, MCP, ChatGPT path, eval harnesses |
-| **Skild AI** | Data Operations Lead — 5 robotic platforms · eval/ops systems · Series C demos |
-
-### Contact
-
-Open to **agent reliability**, **evaluation infrastructure**, and **local-first systems** roles.  
-✉️ [jwalinshah13@gmail.com](mailto:jwalinshah13@gmail.com) · 🌐 [portfolio](https://jwalin-shah.github.io) · 💼 [linkedin](https://linkedin.com/in/jwalin-shah)
+LifeOps is still being assembled from separate projects. The local proof demonstrates a bounded file operation, independent verification, and restart recovery in a hermetic fixture. It does not demonstrate access to every app or repository, production credentials, a live HomeBase/Bridge loop, or a deployed service.
