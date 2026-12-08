@@ -13,36 +13,47 @@ The intended boundaries are:
 | Component | Responsibility |
 | --- | --- |
 | LifeOps *(private, in progress)* | Request, approval, routing, status, and evidence references across workflows |
-| [HomeBase](https://github.com/jwalin-shah/homebase) | Owner decisions, grants, and durable signed receipts, as the public README describes them. Loopback admission is not a production deploy claim. |
+| [HomeBase](https://github.com/jwalin-shah/homebase) | flagship. Owner decisions, grants, and durable signed receipts, as the public README describes them. Loopback admission is not a production deploy claim. |
 | agent-os *(private, unpublished)* | Private work. No implementation contents are stated here. |
-| Bridge ([public architecture](https://github.com/jwalin-shah/bridge-architecture)) | Public architecture and one assurance slice. The runtime implementation remains private. |
-| Axioms ([invariant catalogue](https://github.com/jwalin-shah/axioms)) | Engineering invariants drawn from public systems and formal sources. Corpus counts are not repeated here. |
+| Bridge ([public architecture](https://github.com/jwalin-shah/bridge-architecture)) | flagship. Public architecture and one assurance slice. The runtime implementation remains private. |
+| Axioms ([invariant catalogue](https://github.com/jwalin-shah/axioms)) | supporting. Engineering invariants drawn from public systems and formal sources. Corpus counts are not repeated here. |
 
 This is a **target composition**, not a claim that the components are integrated or running as one service. Production access, HomeBase/Bridge acceptance, OCI execution, and a public execution proof are unverified. This page does not upgrade any of those.
 
-## Selected public projects
+Dispositions were applied from `g1-inventory/inventory.json` sha256 `b6e56f99d82cabaacc6eb2a417b64197a596a04b1917c29b2a9c8266b87618f6`.
 
-Original public repositories checked with `gh repo view` for this revision. No inventory disposition file was available.
+## flagship
 
-- [OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) — public grounded financial-document QA case study. The recorded score stays in that README.
-- [Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift) — fully local macOS dictation using Swift and CoreML. Rates that are absent from the README are omitted.
-- [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) — public, runnable assurance slice for leased execution and independent verification. The runtime stays private.
-- [HomeBase](https://github.com/jwalin-shah/homebase) — local-first admission authority and durable signed receipts. Not a production deploy claim.
-- [Trajectory](https://github.com/jwalin-shah/trajectory) — normalizes agent transcripts into validated records.
-- [Personal Assistant](https://github.com/jwalin-shah/personal-assistant) — local-first assistant runtime with deterministic tool routing and provider choice.
-- [Inbox](https://github.com/jwalin-shah/inbox) — local communication interface over selected personal-data sources.
-- [Data Connect Framework](https://github.com/jwalin-shah/data-connect-framework) — public schemas and pipelines. The README excludes private account data.
-- [Axioms](https://github.com/jwalin-shah/axioms) — engineering invariants from public systems and formal sources.
-- [WorldLoop](https://github.com/jwalin-shah/worldloop) — research prototype for compiling workflow context. The README describes sanitized fixtures. No OCI or production deployment is claimed.
-- [M5 Tools](https://github.com/jwalin-shah/m5tools) — Apple Silicon monitoring utilities. The README describes the repository as actively maintained.
+- [WorldLoop](https://github.com/jwalin-shah/worldloop) — flagship. The README describes a compiler that turns open-ended agent behavior into a smaller typed program. The public demo text says sanitized fixtures. No OCI or production deployment is claimed.
+- [HomeBase](https://github.com/jwalin-shah/homebase) — flagship. Local-first admission authority and durable signed receipts. Not a production deploy claim.
+- [Inbox](https://github.com/jwalin-shah/inbox) — flagship. Privacy-first local inbox over personal communication sources, as the README describes it.
+- [Personal Assistant](https://github.com/jwalin-shah/personal-assistant) — flagship. Local-first assistant runtime with deterministic tool routing and provider choice.
+- [Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift) — flagship. Fully local macOS dictation using Swift and CoreML. The README records that tests pass (`./bin/test` — 62/62). Rates that are absent from the README are omitted.
+- [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) — flagship. Public, runnable assurance slice for leased execution and independent verification. The runtime stays private.
 
-## Upstream work and forks
+## research_prototype
+
+- [OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) — research_prototype. Public grounded financial-document QA case study. The recorded score stays in that README.
+
+## supporting
+
+- [Trajectory](https://github.com/jwalin-shah/trajectory) — supporting. Normalizes agent transcripts into validated records. It is not a flagship.
+- [Axioms](https://github.com/jwalin-shah/axioms) — supporting. Engineering invariants from public systems and formal sources. Corpus counts are not printed.
+- [M5 Tools](https://github.com/jwalin-shah/m5tools) — supporting. The README says a one-line system description is still coming.
+
+## consolidate
+
+- [Data Connect Framework](https://github.com/jwalin-shah/data-connect-framework) — consolidate. Public schema template for the Personal Data Engine. The README excludes private account data.
+
+## historical
 
 Merged pull requests on [OpenHuman](https://github.com/tinyhumansai/openhuman) include [contact resolution and scoring](https://github.com/tinyhumansai/openhuman/pull/1259), [memory namespaces and recall citations](https://github.com/tinyhumansai/openhuman/pull/803), [capability privacy metadata](https://github.com/tinyhumansai/openhuman/pull/760), and [segmented chat reconciliation](https://github.com/tinyhumansai/openhuman/pull/1469). No pull-request total is stated here.
 
-The personal fork [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is an archived fork of `tinyhumansai/openhuman`. It is not current work.
+The personal fork [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is historical: an archived fork of `tinyhumansai/openhuman`. It is not current work.
 
-[firstmate](https://github.com/jwalin-shah/firstmate) is a fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate). It is not original work.
+## upstream_fork
+
+[firstmate](https://github.com/jwalin-shah/firstmate) is an upstream_fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate). It is not original work.
 
 ## Private work
 

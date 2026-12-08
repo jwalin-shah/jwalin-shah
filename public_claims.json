@@ -9,12 +9,19 @@
     "https://jwalin-shah.github.io",
     "mailto:jwalinshah13@gmail.com",
     "https://linkedin.com/in/jwalin-shah",
+    "https://github.com/jwalin-shah/worldloop",
+    "https://github.com/jwalin-shah/homebase",
+    "https://github.com/jwalin-shah/inbox",
+    "https://github.com/jwalin-shah/personal-assistant",
+    "https://github.com/jwalin-shah/voice-engine-swift",
+    "https://github.com/jwalin-shah/bridge-architecture",
+    "https://github.com/jwalin-shah/officeqa-arena",
+    "https://github.com/jwalin-shah/trajectory",
+    "https://github.com/jwalin-shah/axioms",
+    "https://github.com/jwalin-shah/m5tools",
+    "https://github.com/jwalin-shah/data-connect-framework",
     "https://github.com/tinyhumansai/openhuman",
     "https://github.com/jwalin-shah/openhuman",
-    "https://github.com/jwalin-shah/voice-engine-swift",
-    "https://github.com/jwalin-shah/officeqa-arena",
-    "https://github.com/jwalin-shah/bridge-architecture",
-    "https://github.com/jwalin-shah/homebase",
     "https://github.com/jwalin-shah/firstmate",
     "https://github.com/kunchenguid/firstmate"
   ],
@@ -23,13 +30,14 @@
     "pillars": ["orchestration", "verification", "evaluation", "memory", "local inference"]
   },
   "selected_systems_order": [
-    "officeqa-arena",
-    "voice-engine-swift",
-    "bridge-architecture",
+    "worldloop",
     "homebase",
-    "trajectory"
+    "inbox",
+    "personal-assistant",
+    "voice-engine-swift",
+    "bridge-architecture"
   ],
   "limitations": [
-    "g1-inventory/inventory.json was absent. Project notes use public repositories checked with gh repo view. The personal OpenHuman fork is archived. firstmate is a fork of kunchenguid/firstmate. LifeOps production, OCI, and deploy status stay unverified. Knowledge-measurement contents are withheld."
+    "Dispositions were applied from g1-inventory/inventory.json sha256 b6e56f99d82cabaacc6eb2a417b64197a596a04b1917c29b2a9c8266b87618f6. LifeOps production, OCI, and deploy status stay unverified. Knowledge-measurement contents are withheld."
   ]
 }

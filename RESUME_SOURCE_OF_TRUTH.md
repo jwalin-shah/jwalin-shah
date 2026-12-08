@@ -37,7 +37,7 @@ Status legend:
 
 | ID | Canonical claim | Status | Evidence / audit note | Résumé treatment |
 |---|---|---|---|---|
-| OH-01 | 69 merged upstream OpenHuman PRs | PUBLIC | 100 recent authored PRs were reviewed; 69 were merged. Representative work: [#1259](https://github.com/tinyhumansai/openhuman/pull/1259), [#803](https://github.com/tinyhumansai/openhuman/pull/803), [#760](https://github.com/tinyhumansai/openhuman/pull/760), [#855](https://github.com/tinyhumansai/openhuman/pull/855), [#1469](https://github.com/tinyhumansai/openhuman/pull/1469). | Use exactly “69 merged upstream PRs.” Do not substitute branch commit totals. |
+| OH-01 | 69 merged upstream OpenHuman PRs | unverified | Historical note, kept: 100 recent authored PRs were reviewed; 69 were merged. Representative work: [#1259](https://github.com/tinyhumansai/openhuman/pull/1259), [#803](https://github.com/tinyhumansai/openhuman/pull/803), [#760](https://github.com/tinyhumansai/openhuman/pull/760), [#855](https://github.com/tinyhumansai/openhuman/pull/855), [#1469](https://github.com/tinyhumansai/openhuman/pull/1469). This candidate did not re-count that total. | unverified for this candidate. Do not restore “69 merged upstream PRs.” Link the specific merged pull requests instead. |
 | OH-02 | SQLite-backed contact resolution/scoring with CNContactStore | PUBLIC | Merged in [OpenHuman #1259](https://github.com/tinyhumansai/openhuman/pull/1259), including a mockable cross-platform source. | Use. |
 | OH-03 | Refactored ~1,500 lines of CLI adapters into domain modules | PUBLIC | Merged in [OpenHuman #758](https://github.com/tinyhumansai/openhuman/pull/758). | Use. |
 | OH-04 | Added 196 tests across MCP, services, utilities, and autocomplete | PUBLIC | Merged in [OpenHuman #855](https://github.com/tinyhumansai/openhuman/pull/855). | Use. |
@@ -100,7 +100,7 @@ Fork-heavy repositories, pre-implementation concepts, deprecated experiments, co
 Ordered by likely résumé return on effort:
 
 1. **Publish a Bridge case study.** Create a sanitized public repository or technical write-up with the threat model, spawn/verify/deliver architecture, one real failure trace, the invariant matrix, proof commands, and a fresh-checkout demo. This is the single highest-leverage portfolio improvement.
-2. **Make the OpenHuman contribution record explicit.** Add a portfolio page grouping the 69 merged PRs into memory, RPC/controller architecture, privacy/security, reliability, and tests. Separately label personal-index branches as prototypes.
+2. **Make the OpenHuman contribution record explicit.** Link the specific merged pull requests named in OH-01. The count in that row is unverified for this candidate and must not be printed. Separately label personal-index branches as prototypes.
 3. **Commit the Voice benchmark report.** Check in the external-corpus manifest, model/config hashes, WER and real-time-factor tables, failure categories, and one-command reproduction. This unlocks the stronger 560-clip/WER bullet.
 4. **Publish a sanitized LiveLM evaluation report.** Preserve the 71 × 3 benchmark, 512 probes, status contract, latency distribution, and known limitations without exposing proprietary data.
 5. **Reconcile HomeBase documentation with reality.** Update the root README and system design so implemented features, proof status, and unfinished work agree. Add a clean restart/evidence bundle before promoting it to Tier 1.
