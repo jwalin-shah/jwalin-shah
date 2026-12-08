@@ -2,25 +2,34 @@
   "image_alt_text": {
     "hero-light.svg": "Jwalin Shah — Reliable agent systems, measured end to end.",
     "hero-dark.svg": "Jwalin Shah — Reliable agent systems, measured end to end.",
-    "stats-light.svg": "Proof of work strip: 69 PRs, 77 invariants, 4,400+ evaluations, on-device + 5 robot platforms.",
-    "stats-dark.svg": "Proof of work strip: 69 PRs, 77 invariants, 4,400+ evaluations, on-device + 5 robot platforms."
+    "stats-light.svg": "Capability strip: public source, local dictation, a public assurance slice, and unpublished private work.",
+    "stats-dark.svg": "Capability strip: public source, local dictation, a public assurance slice, and unpublished private work."
   },
   "required_links": [
     "https://jwalin-shah.github.io",
     "mailto:jwalinshah13@gmail.com",
     "https://linkedin.com/in/jwalin-shah",
     "https://github.com/tinyhumansai/openhuman",
+    "https://github.com/jwalin-shah/openhuman",
     "https://github.com/jwalin-shah/voice-engine-swift",
-    "https://github.com/jwalin-shah/officeqa-arena"
+    "https://github.com/jwalin-shah/officeqa-arena",
+    "https://github.com/jwalin-shah/bridge-architecture",
+    "https://github.com/jwalin-shah/homebase",
+    "https://github.com/jwalin-shah/firstmate",
+    "https://github.com/kunchenguid/firstmate"
   ],
   "positioning": {
     "thesis": "Reliable agent systems, measured end to end.",
     "pillars": ["orchestration", "verification", "evaluation", "memory", "local inference"]
   },
   "selected_systems_order": [
-    "openhuman",
-    "voice-engine-swift",
     "officeqa-arena",
-    "bridge"
+    "voice-engine-swift",
+    "bridge-architecture",
+    "homebase",
+    "trajectory"
+  ],
+  "limitations": [
+    "g1-inventory/inventory.json was absent. Project notes use public repositories checked with gh repo view. The personal OpenHuman fork is archived. firstmate is a fork of kunchenguid/firstmate. LifeOps production, OCI, and deploy status stay unverified. Knowledge-measurement contents are withheld."
   ]
 }

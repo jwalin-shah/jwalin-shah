@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Capability strip: Rust+Go, Swift+CoreML, formal assurance, robotics ops.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Capability strip: public source, local dictation, a public assurance slice, and unpublished private work.">
   <defs>
     <style>
       .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -12,22 +12,22 @@
   <text x="40" y="32" class="mono prompt" font-size="13">$ ./stack --strip</text>
   <g transform="translate(40, 58)">
     <text class="mono head">RUST + GO</text>
-    <text y="28" class="mono num">production core</text>
-    <text y="48" class="mono lbl">memory · orchestration</text>
+    <text y="28" class="mono num">public source</text>
+    <text y="48" class="mono lbl">checked repositories</text>
   </g>
   <g transform="translate(250, 58)">
     <text class="mono head">SWIFT + COREML</text>
-    <text y="28" class="mono num">fully local ASR</text>
-    <text y="48" class="mono lbl">measured on-device</text>
+    <text y="28" class="mono num">local dictation</text>
+    <text y="48" class="mono lbl">fully on device</text>
   </g>
   <g transform="translate(490, 58)">
     <text class="mono head">TLA+ · Z3 · LEAN</text>
-    <text y="28" class="mono num">formal assurance</text>
-    <text y="48" class="mono lbl">leases · gates · proofs</text>
+    <text y="28" class="mono num">public slice</text>
+    <text y="48" class="mono lbl">runtime stays private</text>
   </g>
   <g transform="translate(720, 58)">
-    <text class="mono head">ROBOTICS OPS</text>
-    <text y="28" class="mono num">5 platforms</text>
-    <text y="48" class="mono lbl">eval · demos · QA</text>
+    <text class="mono head">PRIVATE WORK</text>
+    <text y="28" class="mono num">unpublished</text>
+    <text y="48" class="mono lbl">no public metrics</text>
   </g>
 </svg>

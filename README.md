@@ -13,32 +13,45 @@ The intended boundaries are:
 | Component | Responsibility |
 | --- | --- |
 | LifeOps *(private, in progress)* | Request, approval, routing, status, and evidence references across workflows |
-| [HomeBase](https://github.com/jwalin-shah/homebase) | Owner decisions, grants, and durable signed receipts |
-| agent-os *(private)* | Compile intent into typed workflows and checkable constraints |
-| Bridge ([public architecture](https://github.com/jwalin-shah/bridge-architecture)) | Isolated worker execution and independent verification |
-| Axioms ([invariant catalogue](https://github.com/jwalin-shah/axioms)) | Reusable engineering invariants and verification guidance |
-| Rex *(operator tooling)* | Reconnectable terminal sessions for people and coding agents; it does not provide authorization |
+| [HomeBase](https://github.com/jwalin-shah/homebase) | Owner decisions, grants, and durable signed receipts, as the public README describes them. Loopback admission is not a production deploy claim. |
+| agent-os *(private, unpublished)* | Private work. No implementation contents are stated here. |
+| Bridge ([public architecture](https://github.com/jwalin-shah/bridge-architecture)) | Public architecture and one assurance slice. The runtime implementation remains private. |
+| Axioms ([invariant catalogue](https://github.com/jwalin-shah/axioms)) | Engineering invariants drawn from public systems and formal sources. Corpus counts are not repeated here. |
 
-This is a **target composition**, not a claim that all components are integrated or running as one service. The LifeOps work has a hermetic local execution proof; production access, HomeBase/Bridge acceptance, and OCI execution remain unproven.
+This is a **target composition**, not a claim that the components are integrated or running as one service. Production access, HomeBase/Bridge acceptance, OCI execution, and a public execution proof are unverified. This page does not upgrade any of those.
 
-## Selected projects
+## Selected public projects
 
-- [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) — public, runnable assurance slice for leased execution and independent verification.
-- [HomeBase](https://github.com/jwalin-shah/homebase) — local-first admission authority and durable signed-receipt source.
-- [Axioms](https://github.com/jwalin-shah/axioms) — engineering invariants drawn from production systems and formal sources.
+Original public repositories checked with `gh repo view` for this revision. No inventory disposition file was available.
+
+- [OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) — public grounded financial-document QA case study. The recorded score stays in that README.
+- [Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift) — fully local macOS dictation using Swift and CoreML. Rates that are absent from the README are omitted.
+- [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) — public, runnable assurance slice for leased execution and independent verification. The runtime stays private.
+- [HomeBase](https://github.com/jwalin-shah/homebase) — local-first admission authority and durable signed receipts. Not a production deploy claim.
+- [Trajectory](https://github.com/jwalin-shah/trajectory) — normalizes agent transcripts into validated records.
 - [Personal Assistant](https://github.com/jwalin-shah/personal-assistant) — local-first assistant runtime with deterministic tool routing and provider choice.
-- [Inbox](https://github.com/jwalin-shah/inbox) — local communication and productivity interface over selected personal-data sources.
-- [Data Connect Framework](https://github.com/jwalin-shah/data-connect-framework) — privacy-conscious schemas and pipelines for normalizing personal data.
-- [Trajectory](https://github.com/jwalin-shah/trajectory) — normalize agent transcripts into validated records for analysis and evaluation.
-- [Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift) — fully local macOS dictation using Swift and CoreML.
-- [OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) — grounded financial-document QA evaluation case study.
-- [WorldLoop](https://github.com/jwalin-shah/worldloop) — research prototype for compiling workflow context and execution policies.
-- [M5 Tools](https://github.com/jwalin-shah/m5tools) — Apple Silicon monitoring and thermal utilities.
+- [Inbox](https://github.com/jwalin-shah/inbox) — local communication interface over selected personal-data sources.
+- [Data Connect Framework](https://github.com/jwalin-shah/data-connect-framework) — public schemas and pipelines. The README excludes private account data.
+- [Axioms](https://github.com/jwalin-shah/axioms) — engineering invariants from public systems and formal sources.
+- [WorldLoop](https://github.com/jwalin-shah/worldloop) — research prototype for compiling workflow context. The README describes sanitized fixtures. No OCI or production deployment is claimed.
+- [M5 Tools](https://github.com/jwalin-shah/m5tools) — Apple Silicon monitoring utilities. The README describes the repository as actively maintained.
+
+## Upstream work and forks
+
+Merged pull requests on [OpenHuman](https://github.com/tinyhumansai/openhuman) include [contact resolution and scoring](https://github.com/tinyhumansai/openhuman/pull/1259), [memory namespaces and recall citations](https://github.com/tinyhumansai/openhuman/pull/803), [capability privacy metadata](https://github.com/tinyhumansai/openhuman/pull/760), and [segmented chat reconciliation](https://github.com/tinyhumansai/openhuman/pull/1469). No pull-request total is stated here.
+
+The personal fork [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is an archived fork of `tinyhumansai/openhuman`. It is not current work.
+
+[firstmate](https://github.com/jwalin-shah/firstmate) is a fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate). It is not original work.
+
+## Private work
+
+One knowledge-measurement effort is private unpublished work. Results, datasets, and runtime details are omitted.
 
 ## How the pieces fit
 
-The direction is: **personal sources and project repositories → explicit request and owner decision → typed workflow → bounded worker → separate verification → durable receipt and readable status**. Rex can keep a human or agent connected to a terminal during this work. It is an optional session surface; the workflow policy and durable evidence belong in LifeOps and its authority/verification contracts.
+The intended direction is: personal sources and project repositories, then an explicit request and owner decision, then a typed workflow, then a bounded worker, then separate verification, then a durable receipt. That is a design target. It is not a statement that the loop runs as one service.
 
 ## Current state
 
-LifeOps is still being assembled from separate projects. The local proof demonstrates a bounded file operation, independent verification, and restart recovery in a hermetic fixture. It does not demonstrate access to every app or repository, production credentials, a live HomeBase/Bridge loop, or a deployed service.
+LifeOps is still a private composition of separate projects. Production access, a live HomeBase/Bridge loop, OCI execution, and a published execution proof are unverified.
