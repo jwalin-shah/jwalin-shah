@@ -6,7 +6,7 @@
 
 I evaluate live web search at Break the Web. I also build systems that decide when an agent can safely retry a request and tools that run speech recognition on a Mac.
 
-**[Portfolio & Case Studies](https://jwalin-shah.github.io)** · **[One-page résumé](Jwalin_Shah_Resume_General.pdf)** · **[LinkedIn](https://linkedin.com/in/jwalin-shah)** · **[Email](mailto:jwalinshah13@gmail.com)**
+**[Portfolio & Case Studies](https://jwalin-shah.github.io)** · **[Download résumé (PDF)](https://raw.githubusercontent.com/jwalin-shah/jwalin-shah/main/Jwalin_Shah_Resume_General.pdf)** · **[LinkedIn](https://linkedin.com/in/jwalin-shah)** · **[Email](mailto:jwalinshah13@gmail.com)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg" />
