@@ -162,6 +162,13 @@ class PublicationValidator:
             fail(f"{source} for {image_ref.path} does not match public_claims.json")
 
     def _validate_links(self) -> None:
+        filename = "Jwalin_Shah_Resume_General.pdf"
+        if any(url.endswith("/" + filename) for url in self.claims.required_links):
+            pdf = self.root / filename
+            if not pdf.exists() or not pdf.read_bytes().startswith(b"%PDF-"):
+                fail("Missing or invalid public résumé")
+            if any(p != pdf for p in self.root.glob("*.pdf")):
+                fail("Keep tailored résumé versions in the private project")
         links = self._readme_links()
         if not links:
             fail("README.md has no public links")
