@@ -31,12 +31,12 @@
     </text>
   </g>
   <text x="40" y="92" class="mono name reveal r2" font-size="30">Jwalin Shah</text>
-  <text x="40" y="122" class="mono sub reveal r3" font-size="15.5">AI Systems Engineer — Agent Governance, Grounded Evaluation &amp; Local Inference</text>
-  <text x="40" y="148" class="mono pillars reveal r3" font-size="12.5">formal verification · post-cutoff evals · sandboxed MCP &amp; WASI · Apple Silicon ML</text>
+  <text x="40" y="122" class="mono sub reveal r3" font-size="14">AI Systems Engineer — Agent Governance, Grounded Evaluation &amp; Local Inference</text>
+  <text x="40" y="148" class="mono pillars reveal r3" font-size="12">formal verification · post-cutoff evals · sandboxed MCP &amp; WASI · Apple Silicon ML</text>
   <line x1="40" y1="168" x2="860" y2="168" class="rule reveal r4"/>
   <g class="reveal r4" transform="translate(40, 198)">
-    <text class="mono" font-size="12">
-      <tspan class="num">98.7–99%</tspan><tspan class="lbl"> hybrid router</tspan><tspan class="sep"> · </tspan><tspan class="num">75.0%</tspan><tspan class="lbl"> OfficeQA ($1.71)</tspan><tspan class="sep"> · </tspan><tspan class="num">77</tspan><tspan class="lbl"> TLA+/Dafny invariants</tspan><tspan class="sep"> · </tspan><tspan class="num">69</tspan><tspan class="lbl"> OpenHuman PRs</tspan>
+    <text class="mono" font-size="11.5">
+      <tspan class="num">98.7–99%</tspan><tspan class="lbl"> router</tspan><tspan class="sep"> · </tspan><tspan class="num">75%</tspan><tspan class="lbl"> OfficeQA ($1.71)</tspan><tspan class="sep"> · </tspan><tspan class="num">77</tspan><tspan class="lbl"> TLA+/Dafny specs</tspan><tspan class="sep"> · </tspan><tspan class="num">69</tspan><tspan class="lbl"> OpenHuman PRs</tspan>
     </text>
     <text x="820" y="0" text-anchor="end" class="mono prompt" font-size="11">jwalin-shah.github.io</text>
   </g>

@@ -22,12 +22,12 @@
     <text y="28" class="mono num">2,191+ facts/$1</text>
     <text y="50" class="mono lbl">LiveLM 3-Pillar &amp; OfficeQA</text>
   </g>
-  <g transform="translate(475, 80)">
+  <g transform="translate(470, 80)">
     <text class="mono head">MCP &amp; WASI APPS</text>
     <text y="28" class="mono num">React 19 · WASI</text>
     <text y="50" class="mono lbl">LinkTrail &amp; Learning OS</text>
   </g>
-  <g transform="translate(690, 80)">
+  <g transform="translate(675, 80)">
     <text class="mono head">RUST · SWIFT · C99</text>
     <text y="28" class="mono num">69 PRs · CoreML</text>
     <text y="50" class="mono lbl">OpenHuman, Voice &amp; SMC</text>
