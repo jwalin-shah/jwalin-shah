@@ -4,17 +4,34 @@
   <img alt="Jwalin Shah — AI systems engineer working on search evaluation, coding agents and local ML." src="hero-light.svg" />
 </picture>
 
-I evaluate live web search at Break the Web. I also build systems that decide when an agent can safely retry a request and tools that run speech recognition on a Mac.
+I evaluate live web search at Break the Web. I also build ChatGPT apps, experiment with Gemma and work on ways to give an agent a task without losing track of what it did.
 
 **[Portfolio & Case Studies](https://jwalin-shah.github.io)** · **[Download résumé (PDF)](https://raw.githubusercontent.com/jwalin-shah/jwalin-shah/main/Jwalin_Shah_Resume_General.pdf)** · **[LinkedIn](https://linkedin.com/in/jwalin-shah)** · **[Email](mailto:jwalinshah13@gmail.com)**
+
+## What I’m building
+
+**LifeOps** · I’m building a personal workspace for delegating work to agents. If I ask for a code change and the worker times out, I want to know whether it started, what changed and whether it’s safe to retry. I’m connecting [HomeBase](https://github.com/jwalin-shah/homebase) for approvals with [Bridge](https://github.com/jwalin-shah/bridge-architecture) for independent checks.
+
+**ChatGPT apps and plugins** · I built **LinkTrail** to read papers inside ChatGPT and keep each question attached to the passage that prompted it. **Learning OS** turns research questions into coding practice with sandboxed tests. At Break the Web, I built a **LiveLM** plugin for searching news and following how a story changes.
+
+## Gemma and hackathons
+
+| Project | What I explored |
+| --- | --- |
+| **Gemma 4 Good** · Kaggle hackathon | Could one question connect a restaurant mentioned in a text, a menu photo and a free evening? I built local data connectors for an Inbox prototype. |
+| [GemmaBot](https://github.com/jwalin-shah/gemmabot) | I connected Gemma 4 to a simulated robot arm and built a viewer to compare its proposed moves with human demonstrations. |
+| [Squat Coach](https://github.com/jwalin-shah/squat-coach) | I paired pose tracking and movement rules with a local Gemma model for coaching feedback. |
+| [AGI House](https://github.com/jwalin-shah/agihouse) | I built an assistant that turns speech into proposed actions on Even Realities G2 glasses. |
+| [WorldLoop](https://github.com/jwalin-shah/worldloop) · CoreWeave Hacks | I turned agent runs into smaller workflows that can be replayed on sample data. |
+| [RoboReplan](https://github.com/jwalin-shah/robo-replan) · OpenEnv hackathon | I built a tabletop environment where a robot revises its plan after seeing what its last move actually did. |
+
+## Engineering case studies
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="stats-light.svg" />
   <img alt="OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase models agent decisions in five Dafny modules. I built offline Mac dictation." src="stats-light.svg" />
 </picture>
-
-## Start with these projects
 
 **[OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena) · Where financial answers go wrong**
 
@@ -32,7 +49,7 @@ Bridge checks proposed changes in a separate checkout. The runtime is private, b
 
 **LiveLM · When should a search system ask for help?**
 
-At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash declined to answer. Accuracy rose from 94.0% with Exa Lite alone to 98.7%. Estimated retrieval and reading costs fell 78.8%. These are private benchmark results. [See the comparison](https://jwalin-shah.github.io/#story-livelm).
+At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash declined to answer. Accuracy rose from 94.0% with Exa Lite alone to 98.7%. Estimated retrieval and reading costs fell 78.8%. [See the comparison](https://jwalin-shah.github.io/#story-livelm).
 
 ## On my Mac
 
@@ -50,7 +67,7 @@ At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash 
 <details>
 <summary>More repositories and attribution</summary>
 
-I also work on [bounded execution](https://github.com/jwalin-shah/worldloop), [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
+I also work on [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
 
 - **Forks & archives:** Personal [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is an archived fork of [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman); [jwalin-shah/firstmate](https://github.com/jwalin-shah/firstmate) is an upstream fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate).
 
