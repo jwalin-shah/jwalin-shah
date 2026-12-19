@@ -26,18 +26,18 @@
   </defs>
   <rect width="900" height="230" fill="#0e1410" rx="10"/>
   <g transform="translate(40, 36)">
-    <text class="mono reveal r1" font-size="15">
-      <tspan class="prompt">$</tspan> <tspan class="cmd">whoami</tspan><tspan class="cursor blink">▌</tspan>
+    <text class="mono reveal r1" font-size="15" fill="#e8e4dc">
+      <tspan class="prompt" fill="#e07a5f">$</tspan> <tspan class="cmd" fill="#e8e4dc">whoami</tspan><tspan class="cursor blink" fill="#e07a5f">▌</tspan>
     </text>
   </g>
-  <text x="40" y="92" class="mono name reveal r2" font-size="30">Jwalin Shah</text>
-  <text x="40" y="122" class="mono sub reveal r3" font-size="14">AI Systems Engineer — Agent Governance, Grounded Evaluation &amp; Local Inference</text>
-  <text x="40" y="148" class="mono pillars reveal r3" font-size="12">formal verification · post-cutoff evals · sandboxed MCP &amp; WASI · Apple Silicon ML</text>
-  <line x1="40" y1="168" x2="860" y2="168" class="rule reveal r4"/>
+  <text x="40" y="92" class="mono name reveal r2" font-size="30" fill="#f5f1ea">Jwalin Shah</text>
+  <text x="40" y="122" class="mono sub reveal r3" font-size="14" fill="#b8aea0">AI Systems Engineer — Agent Governance, Grounded Evaluation &amp; Local Inference</text>
+  <text x="40" y="148" class="mono pillars reveal r3" font-size="12" fill="#d4cdc2">formal verification · post-cutoff evals · sandboxed MCP &amp; WASI · Apple Silicon ML</text>
+  <line x1="40" y1="168" x2="860" y2="168" class="rule reveal r4" stroke="#2a322c"/>
   <g class="reveal r4" transform="translate(40, 198)">
-    <text class="mono" font-size="11.5">
-      <tspan class="num">98.7–99%</tspan><tspan class="lbl"> router</tspan><tspan class="sep"> · </tspan><tspan class="num">75%</tspan><tspan class="lbl"> OfficeQA ($1.71)</tspan><tspan class="sep"> · </tspan><tspan class="num">77</tspan><tspan class="lbl"> TLA+/Dafny specs</tspan><tspan class="sep"> · </tspan><tspan class="num">69</tspan><tspan class="lbl"> OpenHuman PRs</tspan>
+    <text class="mono" font-size="11.5" fill="#b8aea0">
+      <tspan class="num" fill="#e07a5f">98.7–99%</tspan><tspan class="lbl" fill="#b8aea0"> router</tspan><tspan class="sep" fill="#4f5c53"> · </tspan><tspan class="num" fill="#e07a5f">75%</tspan><tspan class="lbl" fill="#b8aea0"> OfficeQA ($1.71)</tspan><tspan class="sep" fill="#4f5c53"> · </tspan><tspan class="num" fill="#e07a5f">77</tspan><tspan class="lbl" fill="#b8aea0"> TLA+/Dafny specs</tspan><tspan class="sep" fill="#4f5c53"> · </tspan><tspan class="num" fill="#e07a5f">69</tspan><tspan class="lbl" fill="#b8aea0"> OpenHuman PRs</tspan>
     </text>
-    <text x="820" y="0" text-anchor="end" class="mono prompt" font-size="11">jwalin-shah.github.io</text>
+    <text x="820" y="0" text-anchor="end" class="mono prompt" font-size="11" fill="#e07a5f">jwalin-shah.github.io</text>
   </g>
 </svg>
