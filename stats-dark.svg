@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase has 5 Dafny modules that verify with 0 errors. I built offline Mac dictation.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase models agent decisions in five Dafny modules. I built offline Mac dictation.">
   <defs>
     <style>
       .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -24,8 +24,8 @@
   </g>
   <g transform="translate(470, 80)">
     <text class="mono head">HOMEBASE</text>
-    <text y="28" class="mono num">Dafny-verified</text>
-    <text y="50" class="mono lbl">5 modules, 0 errors</text>
+    <text y="28" class="mono num">Retry rules</text>
+    <text y="50" class="mono lbl">5 Dafny modules</text>
   </g>
   <g transform="translate(675, 80)">
     <text class="mono head">VOICE ENGINE</text>

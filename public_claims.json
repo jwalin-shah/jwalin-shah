@@ -2,8 +2,9 @@
   "image_alt_text": {
     "hero-light.svg": "Jwalin Shah — AI systems engineer working on search evaluation, coding agents and local ML.",
     "hero-dark.svg": "Jwalin Shah — AI systems engineer working on search evaluation, coding agents and local ML.",
-    "stats-light.svg": "OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase has 5 Dafny modules that verify with 0 errors. I built offline Mac dictation.",
-    "stats-dark.svg": "OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase has 5 Dafny modules that verify with 0 errors. I built offline Mac dictation."
+    "stats-light.svg": "OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase models agent decisions in five Dafny modules. I built offline Mac dictation.",
+    "stats-dark.svg": "OfficeQA scored 75% for $1.71. I merged 83 PRs upstream in OpenHuman. HomeBase models agent decisions in five Dafny modules. I built offline Mac dictation.",
+    "inbox-example.png": "Portfolio demo showing a fictional GitHub review alongside Gmail and Calendar in the Inbox walkthrough."
   },
   "required_links": [
     "https://jwalin-shah.github.io",
