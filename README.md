@@ -24,6 +24,7 @@ I evaluate live web search at Break the Web. I also build ChatGPT apps, experime
 | [AGI House](https://github.com/jwalin-shah/agihouse) | I built an assistant that turns speech into proposed actions on Even Realities G2 glasses. |
 | [WorldLoop](https://github.com/jwalin-shah/worldloop) · CoreWeave Hacks | I turned agent runs into smaller workflows that can be replayed on sample data. |
 | [RoboReplan](https://github.com/jwalin-shah/robo-replan) · OpenEnv hackathon | I built a tabletop environment where a robot revises its plan after seeing what its last move actually did. |
+| [TrueConsent](https://github.com/Advittt/TrueConsent) · YC Agent Hack Day | I co-built a medical consent-form and claim-appeal assistant to help patients understand billing denials in plain English. |
 
 ## Engineering case studies
 
