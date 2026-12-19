@@ -26,7 +26,7 @@ My [83 merged PRs](https://github.com/tinyhumansai/openhuman/pulls?q=is%3Apr+aut
 
 **[HomeBase](https://github.com/jwalin-shah/homebase) and [Bridge](https://github.com/jwalin-shah/bridge-architecture) · Can a coding agent certify its own work?**
 
-No. In my design a separate verifier checks the commit in a fresh checkout, and HomeBase keeps a signed, append-only record of who approved what. HomeBase's state reducers are modeled in Dafny, and all 5 modules verify with 0 errors, next to a TLA+ spec and Go tests. Bridge's runtime is private. Its public slice is a [TLA+ model and Go tests](https://github.com/jwalin-shah/bridge-architecture/blob/558dade7aa004a7aaf8390451a2138e9cd87b6ed/README.md) for one of the 77 rules I cataloged: each valid lease must have one known owner.
+No. In my design a separate verifier checks the commit in a fresh checkout, and HomeBase keeps a signed, append-only record of who approved what. HomeBase's state reducers are modeled in Dafny, and all 5 modules verify with 0 errors, next to TLA+ specs and Go tests. Bridge's runtime is private. Its public slice is a [TLA+ model and Go tests](https://github.com/jwalin-shah/bridge-architecture/blob/558dade7aa004a7aaf8390451a2138e9cd87b6ed/README.md) for one of the 77 rules I cataloged: each valid lease must have one known owner.
 
 **LiveLM · When should a search system ask for help?**
 
@@ -36,7 +36,7 @@ At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash 
 
 - **[Inbox](https://github.com/jwalin-shah/inbox)** brings eight services into one terminal and runs transcription and autocomplete locally. [Try a fictional example](https://jwalin-shah.github.io/#story-inbox).
 - **[Voice Engine](https://github.com/jwalin-shah/voice-engine-swift)** types what I dictate into the focused app. Core ML runs on the Mac without a network call or a clipboard round trip.
-- **[M5 Tools](https://github.com/jwalin-shah/m5tools)** reads Apple Silicon sensors, logs changes in C99 and displays them in a Go terminal monitor.
+- **[M5 Tools](https://github.com/jwalin-shah/m5tools)** reads Apple Silicon sensors through AppleSMC, logs changes in C99 ([m5logd](https://github.com/jwalin-shah/m5tools/tree/main/m5logd), [m5fand](https://github.com/jwalin-shah/m5tools/tree/main/m5fand)) and displays them in a Go terminal monitor ([m5mon](https://github.com/jwalin-shah/m5tools/tree/main/m5mon)).
 
 <details>
 <summary>More repositories and attribution</summary>
