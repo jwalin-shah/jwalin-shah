@@ -1,6 +1,6 @@
 # Jwalin Shah — Resume Source of Truth
 
-Last audited: 2026-08-02
+Last audited: 2026-12-19
 
 This is the durable working file behind the one-page résumé. It records what belongs in the master version, what is supported by public or private evidence, what should be tailored for a role, and what still needs proof before it is used.
 
@@ -117,6 +117,20 @@ The master résumé should remain the source. Create role variants by swapping n
 | Evaluation / applied research | OfficeQA, LiveLM, OpenHuman | Jarvis evaluation metrics | Skild staffing details |
 | Local inference / Apple platforms | Voice, Jarvis, OpenHuman | Inbox | Formal-method counts if space is tight |
 | Robotics / physical AI | Skild, Voice | GemmaBot and verified robotics work | Personal-data integration |
+
+## December 2026 verified systems & benchmarks
+
+| System | Status | Verified details (Dec 2026) |
+|---|---|---|
+| Break The Web / LiveLM 3-Pillar Benchmark & ChatGPT MCP Gateway | PRIVATE | Dec 18, 2026: 600-Q Pillar 1 benchmark; 50-Q live prospective hybrid router `98.7%–99.0%` accuracy at `45%–79%` lower cost; 100-dossier Knowledge Density `2,191–2,295` verified facts/$1 & `4.95/5` temporal accuracy; Deep Research `16.0s` / `$0.0611` vs `88.9s` / `9.5m`; `263ms` warm `/api/flash`; `1,099` retrieval tests in `livelm-retrieval`; clean-room `btw-knowledge-measurement-lab`. |
+| LinkTrail | PRIVATE | Node 24 / TS 5.9 MCP research reader + single-file React 19 MCP UI + SQLite FTS5 + pinned-DNS SSRF guard + `interview_session.v1`; `26/26` tests. |
+| Learning OS | PRIVATE | Python 3.13 + `wasi_python` WASI CPython sandbox + SHA-256 `runner_receipt.v1` + `strict_lock` FastMCP tutor across 17 drills; `25/25` WASI tests. |
+| LifeOps | PRIVATE | `1,457+` tests; Mac<->OCI Ed25519 broker + single-use SQLite WAL CAS leases; `3.5 GiB -> 566 MiB` (`-84%`) DB compaction & `-97.5%` dispatcher RSS. |
+| HomeBase & Bridge | PUBLIC / PRIVATE | Go 1.26, Ed25519, Dafny reducers, 8 TLA+ & 2 Dafny specs, Seatbelt `(deny default)`. |
+| MintMux | PRIVATE | Go 1.26 PTY + `gopher-lua`. |
+| Inbox | PUBLIC | `2,034` pytest tests. |
+| VoiceEngine Swift | PUBLIC | Moonshine CoreML ANE+CPU; `62/62` tests (`./bin/test`). |
+| OfficeQA Arena | PUBLIC | `184.5/246` (75.0%) @ `$1.71`. |
 
 ## Maintenance rules
 

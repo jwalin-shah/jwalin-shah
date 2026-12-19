@@ -38,6 +38,35 @@
     "bridge-architecture"
   ],
   "limitations": [
-    "Dispositions were applied from g1-inventory/inventory.json sha256 b6e56f99d82cabaacc6eb2a417b64197a596a04b1917c29b2a9c8266b87618f6. LifeOps production, OCI, and deploy status stay unverified. Knowledge-measurement contents are withheld."
-  ]
+    "Dispositions were applied from g1-inventory/inventory.json sha256 b6e56f99d82cabaacc6eb2a417b64197a596a04b1917c29b2a9c8266b87618f6. Private repositories (LifeOps, Bridge runtime, LiveLM/btw-knowledge-measurement-lab, LinkTrail, Learning OS, MintMux) remain unlinked. Production deployment claims are kept strictly scoped to verified measurements."
+  ],
+  "dec_2026_updates": {
+    "updated_at": "2026-12-19",
+    "livelm_btw_benchmark": {
+      "date": "2026-12-18",
+      "pillar_1_questions": 600,
+      "live_prospective_router_questions": 50,
+      "hybrid_router_accuracy": "98.7%–99.0%",
+      "hybrid_router_cost_reduction": "45%–79%",
+      "knowledge_density_dossiers": 100,
+      "verified_facts_per_dollar": "2,191–2,295",
+      "temporal_accuracy": "4.95/5",
+      "deep_research_latency_and_cost": "16.0s / $0.0611 vs 88.9s / 9.5m",
+      "warm_api_flash_latency": "263ms",
+      "livelm_retrieval_tests": 1099,
+      "clean_room_lab": "btw-knowledge-measurement-lab"
+    },
+    "mcp_applications": {
+      "linktrail": "Node 24/TS 5.9 MCP research reader + single-file React 19 MCP UI + SQLite FTS5 + pinned-DNS SSRF guard + interview_session.v1 (26/26 tests)",
+      "learning_os": "Python 3.13 + wasi_python WASI CPython sandbox + SHA-256 runner_receipt.v1 + strict_lock FastMCP tutor across 17 drills (25/25 WASI tests)"
+    },
+    "agent_infrastructure_and_systems": {
+      "lifeops": "1,457+ tests; Mac<->OCI Ed25519 broker + single-use SQLite WAL CAS leases; 3.5 GiB -> 566 MiB (-84%) DB compaction & -97.5% dispatcher RSS",
+      "homebase_and_bridge": "Go 1.26, Ed25519, Dafny reducers, 8 TLA+ & 2 Dafny specs, Seatbelt (deny default)",
+      "mintmux": "Go 1.26 PTY + gopher-lua",
+      "inbox": "2,034 pytest tests",
+      "voice_engine_swift": "Moonshine CoreML ANE+CPU, 62/62 tests",
+      "officeqa_arena": "184.5/246 (75.0%) @ $1.71"
+    }
+  }
 }

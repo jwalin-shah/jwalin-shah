@@ -1,8 +1,20 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="hero-light.svg" />
+  <img alt="Jwalin Shah — Reliable agent systems, measured end to end." src="hero-light.svg" />
+</picture>
+
 # Jwalin Shah
 
 I build reliable AI systems with explicit boundaries: local-first tools, grounded retrieval, safe execution, and independent verification.
 
 [Portfolio](https://jwalin-shah.github.io) · [LinkedIn](https://linkedin.com/in/jwalin-shah) · [Email](mailto:jwalinshah13@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="stats-light.svg" />
+  <img alt="Capability strip: public source, local dictation, a public assurance slice, and unpublished private work." src="stats-light.svg" />
+</picture>
 
 ## The system I am building
 
@@ -55,9 +67,32 @@ The personal fork [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhum
 
 [firstmate](https://github.com/jwalin-shah/firstmate) is an upstream_fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate). It is not original work.
 
+## Selected December 2026 work
+
+### Break The Web / LiveLM 3-Pillar Benchmark & ChatGPT MCP Gateway *(private)*
+
+- **3-Pillar Benchmark (Dec 18, 2026):** 600-Q Pillar 1 benchmark and 50-Q live prospective hybrid router achieving **98.7%–99.0%** accuracy at **45%–79%** lower cost.
+- **Knowledge Density:** 100-dossier evaluation measuring **2,191–2,295** verified facts/$1 and **4.95/5** temporal accuracy.
+- **Latency & Cost:** Deep Research **16.0s / $0.0611** vs **88.9s / 9.5m**; **263ms** warm `/api/flash`.
+- **Verification & Lab:** `1,099` retrieval tests in `livelm-retrieval` and clean-room `btw-knowledge-measurement-lab`.
+
+### ChatGPT & MCP Applications *(private)*
+
+- **LinkTrail** — Node 24 / TypeScript 5.9 MCP research reader with single-file React 19 MCP UI, SQLite FTS5, pinned-DNS SSRF guard, and `interview_session.v1` (`26/26` tests).
+- **Learning OS** — Python 3.13 + `wasi_python` WASI CPython sandbox with SHA-256 `runner_receipt.v1` and `strict_lock` FastMCP tutor across 17 drills (`25/25` WASI tests).
+
+### Agent Infrastructure & Systems
+
+- **LifeOps** *(private)* — `1,457+` tests; Mac↔OCI Ed25519 broker with single-use SQLite WAL CAS leases; `3.5 GiB → 566 MiB` (`-84%`) DB compaction and `-97.5%` dispatcher RSS.
+- **HomeBase & Bridge** *(Bridge runtime private; [HomeBase](https://github.com/jwalin-shah/homebase) & [Bridge Architecture](https://github.com/jwalin-shah/bridge-architecture) public)* — Go 1.26, Ed25519, Dafny reducers, 8 TLA+ & 2 Dafny specs, Seatbelt `(deny default)`.
+- **MintMux** *(private)* — Go 1.26 PTY multiplexer with `gopher-lua`.
+- **[Inbox](https://github.com/jwalin-shah/inbox)** — `2,034` pytest tests.
+- **[Voice Engine Swift](https://github.com/jwalin-shah/voice-engine-swift)** — Moonshine CoreML ANE+CPU, `62/62` tests (`./bin/test`).
+- **[OfficeQA Arena](https://github.com/jwalin-shah/officeqa-arena)** — `184.5/246` (75.0%) @ `$1.71`.
+
 ## Private work
 
-One knowledge-measurement effort is private unpublished work. Results, datasets, and runtime details are omitted.
+Private repositories (`LifeOps`, `Bridge` runtime, `LiveLM` / `btw-knowledge-measurement-lab`, `LinkTrail`, `Learning OS`, `MintMux`, `agent-os`) remain unlinked and proprietary datasets are omitted.
 
 ## How the pieces fit
 
