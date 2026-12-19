@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="Verified engineering pillars: agent governance, grounded evaluation, sandboxed MCP and WASI apps, and local Rust, Swift, and C99 systems.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="OfficeQA scored 75% for $1.71. Bridge has a public lease model. I merged 83 PRs upstream in OpenHuman and built offline Mac dictation.">
   <defs>
     <style>
       .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -10,26 +10,26 @@
     </style>
   </defs>
   <rect width="900" height="168" fill="#faf7f2" rx="10"/>
-  <text x="40" y="34" class="mono prompt" font-size="13">$ ./systems --verified</text>
+  <text x="40" y="34" class="mono prompt" font-size="13">Selected work · December 2026</text>
   <line x1="40" y1="48" x2="860" y2="48" class="rule"/>
   <g transform="translate(40, 80)">
-    <text class="mono head">AGENT GOVERNANCE</text>
-    <text y="28" class="mono num">TLA+ · Dafny · Go</text>
-    <text y="50" class="mono lbl">Ed25519 leases &amp; Seatbelt</text>
+    <text class="mono head">OFFICEQA</text>
+    <text y="28" class="mono num">75% score</text>
+    <text y="50" class="mono lbl">$1.71 for 246 tasks</text>
   </g>
   <g transform="translate(255, 80)">
-    <text class="mono head">GROUNDED EVALS</text>
-    <text y="28" class="mono num">2,191+ facts/$1</text>
-    <text y="50" class="mono lbl">LiveLM 3-Pillar &amp; OfficeQA</text>
+    <text class="mono head">BRIDGE</text>
+    <text y="28" class="mono num">Lease safety</text>
+    <text y="50" class="mono lbl">TLA+ and Go tests</text>
   </g>
   <g transform="translate(470, 80)">
-    <text class="mono head">MCP &amp; WASI APPS</text>
-    <text y="28" class="mono num">React 19 · WASI</text>
-    <text y="50" class="mono lbl">LinkTrail &amp; Learning OS</text>
+    <text class="mono head">OPENHUMAN</text>
+    <text y="28" class="mono num">83 merged PRs</text>
+    <text y="50" class="mono lbl">Rust and TypeScript</text>
   </g>
   <g transform="translate(675, 80)">
-    <text class="mono head">RUST · SWIFT · C99</text>
-    <text y="28" class="mono num">69 PRs · CoreML</text>
-    <text y="50" class="mono lbl">OpenHuman, Voice &amp; SMC</text>
+    <text class="mono head">VOICE ENGINE</text>
+    <text y="28" class="mono num">Offline speech</text>
+    <text y="50" class="mono lbl">Swift and Core ML</text>
   </g>
 </svg>
