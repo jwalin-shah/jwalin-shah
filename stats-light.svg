@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Capability strip: public source, local dictation, a public assurance slice, and unpublished private work.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" role="img" aria-label="Verified engineering pillars: agent governance, grounded evaluation, sandboxed MCP and WASI apps, and local Rust, Swift, and C99 systems.">
   <defs>
     <style>
       .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
       .prompt { fill: #b8462b; font-weight: 700; }
       .head { fill: #6a5847; font-size: 11px; letter-spacing: 0.06em; }
-      .num  { fill: #b8462b; font-weight: 700; font-size: 16px; }
-      .lbl  { fill: #1a1410; font-size: 13px; }
+      .num  { fill: #b8462b; font-weight: 700; font-size: 15.5px; }
+      .lbl  { fill: #1a1410; font-size: 12px; }
+      .rule { stroke: #d8cfbf; stroke-width: 1; }
     </style>
   </defs>
-  <rect width="900" height="160" fill="#faf7f2" rx="10"/>
-  <text x="40" y="32" class="mono prompt" font-size="13">$ ./stack --strip</text>
-  <g transform="translate(40, 58)">
-    <text class="mono head">RUST + GO</text>
-    <text y="28" class="mono num">public source</text>
-    <text y="48" class="mono lbl">checked repositories</text>
+  <rect width="900" height="168" fill="#faf7f2" rx="10"/>
+  <text x="40" y="34" class="mono prompt" font-size="13">$ ./systems --verified</text>
+  <line x1="40" y1="48" x2="860" y2="48" class="rule"/>
+  <g transform="translate(40, 80)">
+    <text class="mono head">AGENT GOVERNANCE</text>
+    <text y="28" class="mono num">TLA+ · Dafny · Go</text>
+    <text y="50" class="mono lbl">Ed25519 leases &amp; Seatbelt</text>
   </g>
-  <g transform="translate(250, 58)">
-    <text class="mono head">SWIFT + COREML</text>
-    <text y="28" class="mono num">local dictation</text>
-    <text y="48" class="mono lbl">fully on device</text>
+  <g transform="translate(255, 80)">
+    <text class="mono head">GROUNDED EVALS</text>
+    <text y="28" class="mono num">2,191+ facts/$1</text>
+    <text y="50" class="mono lbl">LiveLM 3-Pillar &amp; OfficeQA</text>
   </g>
-  <g transform="translate(490, 58)">
-    <text class="mono head">TLA+ · Z3 · LEAN</text>
-    <text y="28" class="mono num">public slice</text>
-    <text y="48" class="mono lbl">runtime stays private</text>
+  <g transform="translate(475, 80)">
+    <text class="mono head">MCP &amp; WASI APPS</text>
+    <text y="28" class="mono num">React 19 · WASI</text>
+    <text y="50" class="mono lbl">LinkTrail &amp; Learning OS</text>
   </g>
-  <g transform="translate(720, 58)">
-    <text class="mono head">PRIVATE WORK</text>
-    <text y="28" class="mono num">unpublished</text>
-    <text y="48" class="mono lbl">no public metrics</text>
+  <g transform="translate(690, 80)">
+    <text class="mono head">RUST · SWIFT · C99</text>
+    <text y="28" class="mono num">69 PRs · CoreML</text>
+    <text y="50" class="mono lbl">OpenHuman, Voice &amp; SMC</text>
   </g>
 </svg>
