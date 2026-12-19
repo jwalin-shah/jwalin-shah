@@ -12,19 +12,20 @@ I evaluate live web search at Break the Web. I also build ChatGPT apps, experime
 
 **LifeOps** · I’m building a personal workspace for delegating work to agents. If I ask for a code change and the worker times out, I want to know whether it started, what changed and whether it’s safe to retry. I’m connecting [HomeBase](https://github.com/jwalin-shah/homebase) for approvals with [Bridge](https://github.com/jwalin-shah/bridge-architecture) for independent checks.
 
-**ChatGPT apps and plugins** · I built **LinkTrail** to read papers inside ChatGPT and keep each question attached to the passage that prompted it. **Learning OS** turns research questions into coding practice with sandboxed tests. At Break the Web, I built a **LiveLM** plugin for searching news and following how a story changes.
+**ChatGPT apps and plugins** · I built **LinkTrail** (**Built for ChatGPT Hackathon**, Dec 2026) to read papers inside ChatGPT and keep each question attached to the passage that prompted it. **Learning OS** turns those research briefs into coding practice with sandboxed tests. At Break the Web, I built a **LiveLM** ChatGPT plugin for searching news and following how a story changes.
 
 ## Gemma and hackathons
 
 | Project | What I explored |
 | --- | --- |
-| **Gemma 4 Good** · Kaggle hackathon | Could one question connect a restaurant mentioned in a text, a menu photo and a free evening? I built local data connectors for an Inbox prototype. |
-| [GemmaBot](https://github.com/jwalin-shah/gemmabot) | I connected Gemma 4 to a simulated robot arm and built a viewer to compare its proposed moves with human demonstrations. |
-| [Squat Coach](https://github.com/jwalin-shah/squat-coach) | I paired pose tracking and movement rules with a local Gemma model for coaching feedback. |
-| [AGI House](https://github.com/jwalin-shah/agihouse) | I built an assistant that turns speech into proposed actions on Even Realities G2 glasses. |
+| **Gemma 4 Good** · Kaggle hackathon | Could one question connect a restaurant mentioned in a text, a menu photo and a free evening? I built local data connectors for a prototype on top of my Inbox stack. |
+| [GemmaBot](https://github.com/jwalin-shah/gemmabot) · Gemma 4 / Cerebras hackathon | I connected Gemma 4 to a simulated robot arm and built a viewer to compare its proposed moves with human demonstrations. |
+| [Squat Coach](https://github.com/jwalin-shah/squat-coach) · Standalone prototype | I paired pose tracking and movement rules with a local Gemma model for on-device coaching feedback. |
+| [AGI House](https://github.com/jwalin-shah/agihouse) · AGI House hackathon | I built an assistant that turns speech into proposed actions on Even Realities G2 glasses. |
 | [WorldLoop](https://github.com/jwalin-shah/worldloop) · CoreWeave Hacks | I turned agent runs into smaller workflows that can be replayed on sample data. |
 | [RoboReplan](https://github.com/jwalin-shah/robo-replan) · OpenEnv hackathon | I built a tabletop environment where a robot revises its plan after seeing what its last move actually did. |
-| [TrueConsent](https://github.com/Advittt/TrueConsent) · YC Agent Hack Day | I co-built a medical consent-form and claim-appeal assistant to help patients understand billing denials in plain English. |
+| [TrueConsent](https://github.com/Advittt/TrueConsent) · HackerSquad YC Agent Hack Day | I co-built a medical consent-form and claim-appeal assistant to help patients understand billing denials in plain English. |
+| [Proof-of-Action](https://github.com/jwalin-shah/proof-of-action) · Ship to Prod 2026 | I built a personal AI agent with a four-layer privacy firewall so private context cannot leak into public execution proofs. |
 
 ## Engineering case studies
 
@@ -44,7 +45,7 @@ My [83 merged PRs](https://github.com/tinyhumansai/openhuman/pulls?q=is%3Apr+aut
 
 **[HomeBase](https://github.com/jwalin-shah/homebase) and [Bridge](https://github.com/jwalin-shah/bridge-architecture) · When can an agent safely try again?**
 
-When a connection drops after an agent submits a request, a second attempt could repeat the action. I modeled [when to retry, look up the result or ask a person](https://github.com/jwalin-shah/homebase/blob/9a25e652df45095af167de3a61bd23f59a8c4b88/verification/dafny/EffectReducer.dfy) in HomeBase. Its Go ledger records approvals and signed receipts.
+When a connection drops after an agent submits a request, a second attempt could repeat the action. I modeled [when to retry, look up the result or ask a person](https://github.com/jwalin-shah/homebase/blob/9a25e652df45095af167de3a61bd23f59a8c4b88/verification/dafny/EffectReducer.dfy) across five Dafny modules in HomeBase. Its Go ledger records approvals and signed receipts.
 
 Bridge checks proposed changes in a separate checkout. The runtime is private, but you can [run the TLA+ model and Go tests](https://github.com/jwalin-shah/bridge-architecture/blob/558dade7aa004a7aaf8390451a2138e9cd87b6ed/README.md) for one rule. Each valid lease must have one known owner.
 
@@ -68,7 +69,7 @@ At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash 
 <details>
 <summary>More repositories and attribution</summary>
 
-I also work on [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
+Previously at **Skild AI**, I led data operations across five robotic platforms and supported 25+ live Series C investor demos. I also build **MintMux** (a Go PTY multiplexer with Lua scripting), [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
 
 - **Forks & archives:** Personal [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is an archived fork of [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman); [jwalin-shah/firstmate](https://github.com/jwalin-shah/firstmate) is an upstream fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate).
 
