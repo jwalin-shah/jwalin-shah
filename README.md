@@ -12,7 +12,7 @@ I evaluate live web search at Break the Web. I also build ChatGPT apps, experime
 
 **LifeOps** · I’m building a personal workspace for delegating work to agents. If I ask for a code change and the worker times out, I want to know whether it started, what changed and whether it’s safe to retry. I’m connecting [HomeBase](https://github.com/jwalin-shah/homebase) for approvals with [Bridge](https://github.com/jwalin-shah/bridge-architecture) for independent checks.
 
-**ChatGPT apps and plugins** · I built **LinkTrail** (**Built for ChatGPT Hackathon**, Dec 2026) to read papers inside ChatGPT and keep each question attached to the passage that prompted it. **Learning OS** turns those research briefs into coding practice with sandboxed tests. At Break the Web, I built a **LiveLM** ChatGPT plugin for searching news and following how a story changes.
+**ChatGPT apps and plugins** · I built **[LinkTrail](https://github.com/jwalin-shah/linktrail)** (**Built for ChatGPT Hackathon**, Dec 2026) to read papers inside ChatGPT and keep each question attached to the passage that prompted it. **[Learning OS](https://github.com/jwalin-shah/learning-os)** turns those research briefs into coding practice with sandboxed WASI Python tests. At Break the Web, I built a **LiveLM** ChatGPT plugin for searching news and following how a story changes.
 
 ## Gemma and hackathons
 
@@ -69,7 +69,7 @@ At Break the Web I replayed 300 saved questions, using Exa Lite only when Flash 
 <details>
 <summary>More repositories and attribution</summary>
 
-Previously at **Skild AI**, I led data operations across five robotic platforms and supported 25+ live Series C investor demos. I also build **MintMux** (a Go PTY multiplexer with Lua scripting), [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
+Previously at **Skild AI**, I led data operations across five robotic platforms and supported 25+ live Series C investor demos. I also build **[MintMux](https://github.com/jwalin-shah/mintmux)** (a Go PTY multiplexer with Lua scripting), [systems invariants](https://github.com/jwalin-shah/axioms), [tool routing](https://github.com/jwalin-shah/personal-assistant) and [data ingestion](https://github.com/jwalin-shah/data-connect-framework). In [trajectory](https://github.com/jwalin-shah/trajectory) I added Cursor and Gemini adapters and an enrichment layer to Letta's transcript normalizer ([letta-ai/trajectory](https://github.com/letta-ai/trajectory)).
 
 - **Forks & archives:** Personal [jwalin-shah/openhuman](https://github.com/jwalin-shah/openhuman) is an archived fork of [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman); [jwalin-shah/firstmate](https://github.com/jwalin-shah/firstmate) is an upstream fork of [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate).
 
